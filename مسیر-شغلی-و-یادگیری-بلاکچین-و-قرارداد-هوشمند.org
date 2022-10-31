@@ -19,23 +19,24 @@ Answer: All people active in the field of blockchain, both programmers and resea
 
 
 1.   Basic blockchain knowledge
-  * What’s blockchain?
-  * De1. centralization
-  * Blockchain structure
+   * [[https://mihanblockchain.com/what-is-blockchain/][  What’s blockchain?]]  
+   * [[https://mihanblockchain.com/whats-the-difference-between-decentralized-and-distributed/][ Decentralization]]
+   * [[https://mihanblockchain.com/whats-the-difference-between-decentralized-and-distributed/][ Blockchain structure]]
+   * [[https://wallex.ir/blog/%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A8%D9%84%D8%A7%DA%A9%DA%86%DB%8C%D9%86-%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D9%84%D8%A7%DA%A9%DA%86%DB%8C%D9%86/][Application and uses]]
 2. General blockchain knowledge
    * Blockchains
-     *  Etheruem
-     *  Bitcoin
+     *  [[https://wallex.ir/blog/%D8%A7%D8%AA%D8%B1%DB%8C%D9%88%D9%85-%DA%86%DB%8C%D8%B3%D8%AA/][Etheruem]]
+     *  [[https://wallex.ir/blog/bitcoin-blockchain/][Bitcoin]]
      * others
-   * Web3.0
-   * Consensus protocols
-   * Mining and incentive models
-   * Cryptocurrencies
-   * Oracles
+   * [[https://mihanblockchain.com/why-the-web-3-0-matters/][Web3.0]]
+   * [[https://mihanblockchain.com/consensus-protocols-part1/][   Consensus protocols]]
+   * [[https://mihanblockchain.com/what-is-mining/][   Mining and incentive models]]
+   * [[https://wallex.ir/blog/cryptocurrency-vs-digital-currency/][Cryptocurrencies]]
+   * [[https://mihanblockchain.com/what-is-an-oracle/][OraclesOracles]]
 3. Smart contract
-   * Basis of smart contracts
-   * Programming language
-    *  Solidity
+   * [[https://arzdigital.com/smart-contracts-explained/][Basis of smart contracts]]
+   * [[https://blog.logrocket.com/smart-contract-programming-languages/][ Programming language]]
+    *  [[https://cryptozombies.io][ Solidity]]
     *  Rust
     *  Viper
    *  Testing
@@ -43,9 +44,9 @@ Answer: All people active in the field of blockchain, both programmers and resea
     *  Tools
    *    Deployment
    *  ERC standards
-    * ERC-20
-    * ERC-721
-    * ERC-1155
+    * [[https://docs.openzeppelin.com/contracts/4.x/api/token/erc20][ERC-20]]
+    * [[https://docs.openzeppelin.com/contracts/2.x/api/token/erc721][ ERC-721]]
+    * [[https://docs.openzeppelin.com/contracts/3.x/erc1155][  ERC-1155]]
    * Frameworks
     *  Truffle
      * Ganache
@@ -53,7 +54,7 @@ Answer: All people active in the field of blockchain, both programmers and resea
    *  Foundry
    *  Hardhat
 4.  Security
-   *  best Practices
-   *   Tools
+   *  [[https://consensys.github.io/smart-contract-best-practices/][best Practices]]
+   *   [[https://consensys.github.io/smart-contract-best-practices/security-tools/static-and-dynamic-analysis/][Tools]]
 
 * 
