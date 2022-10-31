@@ -1,7 +1,7 @@
 ** Introduction:
 
 ***  The document in front of you contains a series of study and learning topics and resources. I tried to make the basic and elementary topics from good Persian sources so that the process of getting to know this field would be faster and smoother, and then I will go to the reference books and texts for more specialized topics. Before anything, I will answer some general questions
-
+________________________________________________________________________________________________________________________________________________________
 
 *A) Is something going to be taught? Or will a course be held?*
 
@@ -13,10 +13,11 @@ resources in this document that you can read and become familiar with this field
  Answer:Can't we search by ourselves? 
 Answer: Yes, searching and reading the sources yourself is definitely the best method, I used this method myself, but because the way to enter this field and its resources are more limited than the size of the technologies, I created this document to make the learning path a little smoother and the way It will be easier to enter.
 
-*C) Who can participate in producing the content of this document? *
+C) Who can participate in producing the content of this document? *
 
 Answer: All people active in the field of blockchain, both programmers and researchers, can participate in the completion and development of resources.
-
+ ________________________________________________________________________________________________________________________________________________________
+*** Refrences
 
 1.   Basic blockchain knowledge
    * [[https://mihanblockchain.com/what-is-blockchain/][  What’s blockchain?]]  
