@@ -1,8 +1,7 @@
 ** Introduction:
 
 ***  The document in front of you contains a series of study and learning topics and resources. I tried to make the basic and elementary topics from good Persian sources so that the process of getting to know this field would be faster and smoother, and then I will go to the reference books and texts for more specialized topics. Before anything, I will answer some general questions
-________________________________________________________________________________________________________________________________________________________
-
+______________________________________________________________________________________________________________________________________
 *A) Is something going to be taught? Or will a course be held?*
 
  Answer: No, the document ahead of the learning path that includes me and my friends going to the field of blockchain programming, there are a series of 
@@ -16,7 +15,8 @@ Answer: Yes, searching and reading the sources yourself is definitely the best m
 C) Who can participate in producing the content of this document? *
 
 Answer: All people active in the field of blockchain, both programmers and researchers, can participate in the completion and development of resources.
- ________________________________________________________________________________________________________________________________________________________
+ ______________________________________________________________________________________________________________________________________
+
 *** Refrences
 
 1.   Basic blockchain knowledge
@@ -49,8 +49,8 @@ Answer: All people active in the field of blockchain, both programmers and resea
     * [[https://docs.openzeppelin.com/contracts/2.x/api/token/erc721][ ERC-721]]
     * [[https://docs.openzeppelin.com/contracts/3.x/erc1155][  ERC-1155]]
    * Frameworks
-    *  Truffle
-     * Ganache
+    *  [[https://medium.com/haloblock/deploy-your-own-smart-contract-with-truffle-and-ganache-cli-beginner-tutorial-c46bce0bd01e][Truffle]]
+     * [[https://medium.com/haloblock/deploy-your-own-smart-contract-with-truffle-and-ganache-cli-beginner-tutorial-c46bce0bd01e][Ganache ]]
      *  Drizzle
    *  Foundry
    *  Hardhat
